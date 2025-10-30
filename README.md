@@ -14,6 +14,8 @@ Dependencies
 
 `python>=3`: `ponysay` is written in Python 3.
 
+`texinfo`: for generating documentation during the installation.
+
 ### Package building dependencies
 
 `gzip`: Used for compressing manuals (suppressable with `./configure --without-info-compression --without-man-compression`).
@@ -53,8 +55,9 @@ The package is in the official repositories as `community/ponysay`. A Git versio
 #### Chakra
 A git version of the package is available as `ponysay-git` in CCR, alongside a stable package called `ponysay` thanks to an upstream.
 
-#### Debian GNU/Linux
-Debian packages thanks to 'vcheng' can be found [here](http://www.vcheng.org/ponysay/).
+#### x86_64 (64bit) Linux
+The package can be installed via [Homebrew on Linux (Linuxbrew)](https://docs.brew.sh/Homebrew-on-Linux).
+Linuxbrew formula is [available](https://formulae.brew.sh/formula-linux/ponysay).
 
 #### Docker
 Running ponysay on [Docker](https://hub.docker.com/r/mpepping/ponysay/) thanks to 'mpepping' is a easy as:
@@ -69,7 +72,7 @@ docker run -ti --rm mpepping/ponysay "foo"
 The package is in the official Gentoo repository as [games-misc/ponysay](https://packages.gentoo.org/packages/games-misc/ponysay).
 
 #### Mac OS X (OSX) (macOS)
-A `ponysay` [Homebrew](https://github.com/mxcl/homebrew) formula is available.
+A `ponysay` [Homebrew](https://formulae.brew.sh/formula/ponysay) formula is available.
 
 #### Microsoft™ Windows®
 [¯\\\_(ツ)\_/¯](http://fc05.deviantart.net/fs71/i/2011/266/d/e/shrugpony_firefly_by_imaplode-d4aqtvx.png)
@@ -141,7 +144,7 @@ __A:__ [Ask](//github.com/erkin/ponysay/issues) and we'll add!
 
 __Q:__ Which programs do you use to generate the pony files?
 
-__A:__ The pony files are in fact mostly a bunch of selected [browser ponies](//web.student.tuwien.ac.at/~e0427417/browser-ponies/ponies.html), converted using [util-say](//github.com/maandree/util-say),
+__A:__ The pony files are in fact mostly a bunch of selected [browser ponies](//panzi.github.io/Browser-Ponies/), converted using [util-say](//github.com/maandree/util-say),
 Other are taken from desktop ponies, and the others are created specifically for ponysay.
 
 __Q:__ This project look like abandoned...
